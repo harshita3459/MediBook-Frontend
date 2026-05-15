@@ -1,0 +1,70 @@
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    height: 64px;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.topnav-left {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.topnav-logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.topnav-links-desktop {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.topnav-links-desktop a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+    text-decoration: none;
+    transition: color 0.15s ease;
+    padding-bottom: 2px;
+}
+
+.topnav-links-desktop a:hover {
+    color: var(--color-primary);
+}
+
+.topnav-links-desktop a.active {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+    font-weight: 600;
+}
+
+.topnav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+    .topnav-links-desktop {
+        display: none;
+    }
+
+    .topnav-actions .btn-primary {
+        display: none;
+    }
+}
